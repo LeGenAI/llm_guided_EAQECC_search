@@ -12,3 +12,20 @@ year: 2026
 type: software
 license: MIT
 repository-code: "https://github.com/LeGenAI/llm_guided_EAQECC_search"
+preferred-citation:
+  type: article
+  title: "Researcher-in-the-Loop Evolutionary Discovery of Entanglement-Assisted Quantum Code Families"
+  authors:
+    - family-names: "Baek"
+      given-names: "Jae-Hyun"
+    - family-names: "Won"
+      given-names: "Byung-Sun"
+    - family-names: "Kim"
+      given-names: "Jon-Lark"
+  year: 2026
+  doi: "10.48550/arXiv.2610.41183"
+  url: "https://arxiv.org/abs/2610.41183"
+  identifiers:
+    - type: other
+      value: "arXiv:2610.41183"
+      description: "arXiv identifier"
