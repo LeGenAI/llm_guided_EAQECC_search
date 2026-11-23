@@ -45,13 +45,11 @@ Install [elan](https://github.com/leanprover/elan), then run from this directory
 
 ```bash
 lake exe cache get
-lake build \
-  CodingTheoryLib.Research.EAQECCFamily.Definitions \
-  CodingTheoryLib.Research.EAQECCFamily.Theorem1 \
-  CodingTheoryLib.Research.EAQECCFamily.Lemma2 \
-  CodingTheoryLib.Research.EAQECCFamily.Comparator.Theorem1Solution \
-  CodingTheoryLib.Research.EAQECCFamily.Comparator.Lemma2Solution
+lake build
 ```
+
+The default target imports both solution modules, which build the proofs
+of Theorem 1 and Lemma 2 together with their shared definitions.
 
 Lean is pinned to `4.29.0-rc6`; Mathlib is locked to
 `1ea3462986d06c85c98fb18c10082274043405e4`. Preserve `lake-manifest.json` and do not
