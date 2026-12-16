@@ -12,6 +12,16 @@ records are outside the package. The proofs are unchanged from the versions
 checked on 16 and 21 September 2026; only the module and namespace names, now
 `EAQECCFamily`, and the doc comments differ.
 
+## Paper and Lean
+
+| Paper | Lean declaration | File |
+|---|---|---|
+| Theorem 1 | `theorem1_exact` | [Theorem1.lean](CodingTheoryLib/Research/EAQECCFamily/Theorem1.lean#L372) |
+| Lemma 2 | `lemma2_coordinate_normalization` | [Lemma2.lean](CodingTheoryLib/Research/EAQECCFamily/Lemma2.lean#L225) |
+
+[Examples.lean](CodingTheoryLib/Research/EAQECCFamily/Examples.lean) gives concrete codes that satisfy the
+hypotheses of both statements, so neither is vacuous. It is outside the checked package and its manifest.
+
 ## Files
 
 | File under `CodingTheoryLib/Research/EAQECCFamily/` | Purpose |

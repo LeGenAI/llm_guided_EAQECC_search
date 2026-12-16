@@ -1,0 +1,25 @@
+name: Lean
+
+on:
+  push:
+    branches: [main]
+    paths: ["formal/eaqecc/**", ".github/workflows/lean.yml"]
+  pull_request:
+    paths: ["formal/eaqecc/**", ".github/workflows/lean.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: lake build
+        uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: formal/eaqecc
+          build-args: "CodingTheoryLib CodingTheoryLib.Research.EAQECCFamily.Examples"
+          use-mathlib-cache: true
+          use-github-cache: false
