@@ -15,6 +15,7 @@ code constructions, formal proofs, nonexistence certificates and reproduction to
 [Paper](paper/manuscript/paper/main.pdf) · [Start reproducing](docs/REVIEWER_GUIDE.md) · [Result-to-evidence map](docs/RESULTS_AND_EVIDENCE.md) · [Validation record](docs/VALIDATION.md) · [Verification records](VERIFICATION.md) · [SAT & Magma setup](docs/EXTERNAL_VERIFICATION.md)
 
 [![Paperlane Lean: builds](https://pragyaangaur.dev/Paperlane/lean/LeGenAI/llm_guided_EAQECC_search.svg)](https://pragyaangaur.dev/Paperlane/lean/LeGenAI/llm_guided_EAQECC_search.html)
+[![cLEANsheet Static: Gold](https://img.shields.io/badge/cLEANsheet_Static-Gold-D4AF37?style=flat-square)](https://anrgusc.github.io/cLEANsheet/?repo=LeGenAI%2Fllm_guided_EAQECC_search&ref=05037f8f6b5a20977b8cbf342418c87462b59223&arxiv=2610.41183)
 
 ## The researcher-in-the-loop discovery pipeline
 
@@ -34,11 +35,13 @@ Theorem 1's algebraic certificate in Lean. The repository now includes the
 fresh macOS kernel-build and Linux Comparator records. Appendix D
 explains the formal statement and its relation to the EAQECC construction.
 The independent Lemma 2 proof remains available as supporting codebase evidence.
-[VERIFICATION.md](VERIFICATION.md) lists every verification record. The badge
+[VERIFICATION.md](VERIFICATION.md) lists every verification record. The first badge
 above is [Paperlane](https://pragyaangaur.dev/Paperlane/lean/LeGenAI/llm_guided_EAQECC_search.html)'s independent check: it rebuilds
 `formal/eaqecc/` from a clean clone, counts `sorry` and lists the axioms of every
 theorem, but does not compare the Lean statements with the paper; the Comparator
-records do.
+records do. The second badge is the [cLEANsheet](https://anrgusc.github.io/cLEANsheet/?repo=LeGenAI%2Fllm_guided_EAQECC_search&ref=05037f8f6b5a20977b8cbf342418c87462b59223&arxiv=2610.41183) static check
+of commit `05037f8`: it reads the Lean sources and the documentation, without a
+build, and reports no warnings.
 
 ## Main contributions
 
